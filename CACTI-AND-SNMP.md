@@ -8,7 +8,7 @@ This command can be used to view the all SNMP OIDS on a server
 ``````_snmpwalk -c public <server.ip.address> -v2c | grep oid_``````
 
 # Cacti Graph Documentation
-A-************ Install SNMP tools using the following command************
+A- Install SNMP tools using the following command
 
 ``````sudo yum install net-snmp``````
 
