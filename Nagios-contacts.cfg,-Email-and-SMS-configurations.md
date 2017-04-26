@@ -68,7 +68,7 @@
 
 
 
-    #  My Client machine(Ubuntu.cfg): test-a machine 
+# My Client machine(Ubuntu.cfg): test-a machine
 
 
 
