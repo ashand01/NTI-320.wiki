@@ -209,6 +209,5 @@
     # SMS image 
 ![](http://i67.tinypic.com/29hi5x.png)
 
+![](http://i63.tinypic.com/1qiwwh.png)
 
-
-![](https://plus.google.com/photos/106734789883868429354/album/6413420932811322001/6413420933439467890?authkey=CJ2v6cLgpa2uSA)
