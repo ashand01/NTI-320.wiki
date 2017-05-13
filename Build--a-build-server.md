@@ -14,12 +14,39 @@
 
  # Sample Spec
 
-    Name:    ali_spec
-    Version: 1
-    Release: 1%{?dist}
-    Summary: student learning network
+    Name:
+    Version:
+    Release:        1%{?dist}
+    Summary:
 
-    License: GPL
-    Source0: beta 
+    Group:
+    License:
+    URL:
+    Source0:
 
+    BuildRequires:
+    Requires:
+
+    %description
+
+
+    %prep
+    %setup -q
+
+
+    %build
+    %configure
+    make %{?_smp_mflags}
+ 
+
+    %install
+    make install DESTDIR=%{buildroot}
+
+
+    %files
+    %doc
+
+
+
+    %changelog
    
