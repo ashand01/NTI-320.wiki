@@ -458,3 +458,48 @@
 ![](http://i65.tinypic.com/20ijofl.png)
 
 
+# Package Installed 
+
+     [root@httpd-a ashand01]# yum install check_ali_plugin
+     Loaded plugins: fastestmirror
+     nti-320                                            | 2.9 kB     00:00     
+     nti-320/primary_db                                   | 1.6 kB   00:00     
+     Loading mirror speeds from cached hostfile
+     * base: mirror.team-cymru.org
+     * epel: ftp.osuosl.org
+     * extras: repos-tx.psychz.net
+     * updates: mirror.eboundhost.com
+     Resolving Dependencies
+     --> Running transaction check
+     ---> Package check_ali_plugin.x86_64 0:1.0-1.el7.centos will be installed
+     --> Finished Dependency Resolution
+
+    Dependencies Resolved
+
+     ==========================================================================
+     Package              Arch       Version                Repository   Size
+     ==========================================================================
+     Installing:
+     check_ali_plugin     x86_64     1.0-1.el7.centos       nti-320     2.5 k
+
+    Transaction Summary
+    ==========================================================================
+    Install  1 Package
+
+    Total download size: 2.5 k
+    Installed size: 50  
+    Is this ok [y/d/N]: y
+    Downloading packages:
+    check_ali_plugin-1.0-1.el7.centos.x86_64.rpm         | 2.5 kB   00:00     
+    Running transaction check
+    Running transaction test
+    Transaction test succeeded
+    Running transaction
+    Installing : check_ali_plugin-1.0-1.el7.centos.x86_64               1/1 
+    Verifying  : check_ali_plugin-1.0-1.el7.centos.x86_64               1/1 
+
+    Installed:
+    check_ali_plugin.x86_64 0:1.0-1.el7.centos                              
+
+    Complete!
+    [root@httpd-a ashand01]# 
